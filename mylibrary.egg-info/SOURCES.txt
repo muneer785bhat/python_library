@@ -1,0 +1,13 @@
+setup.py
+mylibrary/__init__.py
+mylibrary/calculator.py
+mylibrary/cli.py
+mylibrary/math_utils.py
+mylibrary/string_utils.py
+mylibrary.egg-info/PKG-INFO
+mylibrary.egg-info/SOURCES.txt
+mylibrary.egg-info/dependency_links.txt
+mylibrary.egg-info/entry_points.txt
+mylibrary.egg-info/top_level.txt
+tests/__init__.py
+tests/test_math.py
